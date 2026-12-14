@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laya-decision-research"
+version = "0.1.0"
+description = "Reproducible decision-data and evaluation pipeline for the Laya proposal"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+retrieval = ["scikit-learn==1.9.1"]
+
+[project.scripts]
+laya-research = "laya_research.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

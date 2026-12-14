@@ -1,0 +1,12 @@
+# Direct dependencies from the Python 3.12 research environment.
+# Choose a compatible PyTorch build first if you need CUDA.
+torch==2.14.0
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+transformers==5.17.0
+huggingface-hub==1.32.0
+safetensors==0.8.0
+datasets==5.0.1
+pyarrow==25.0.1
+laya @ git+https://github.com/NandhaKishorM/laya.git@23a17522aa4942da6cce53a995a275760320b691

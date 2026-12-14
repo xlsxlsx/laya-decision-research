@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Scripts compare this frozen file by SHA-256, including its original CRLF bytes.
+/reports/rejection_coverage/policy.json -text
